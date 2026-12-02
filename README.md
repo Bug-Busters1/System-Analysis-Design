@@ -8,7 +8,7 @@ The m3-technical folder holds the technical design we finished in M3: the databa
 
 | Document | To read | To edit |
 | :--- | :--- | :--- |
-| System analysis and design | [pdf](QA_Assistant_System_Analysis_Design.pdf) | - |
+| System analysis and design | [pdf](QA_Assistant_System_Analysis_Design.pdf) | [docx](QA_Assistant_System_Analysis_Design.docx) |
 | Database design | [pdf](m3-technical/BugBusters1_M3_Database_Design.pdf) | [docx](m3-technical/BugBusters1_M3_Database_Design.docx) |
 | API documentation | [pdf](m3-technical/BugBusters1_M3_API_Documentation.pdf) | [docx](m3-technical/BugBusters1_M3_API_Documentation.docx) |
 | System integration | [pdf](m3-technical/BugBusters1_M3_System_Integration.pdf) | [docx](m3-technical/BugBusters1_M3_System_Integration.docx) |
